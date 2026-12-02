@@ -48,6 +48,11 @@ npm start
 
 All requests to `federalregister.gov` send an explicit `User-Agent` header (`McpStamp-FederalRegister/1.0 (support@zovo.one)`). Edge caching on Cloudflare Workers applies strictly to HTTP 2xx responses so upstream errors are never cached. Every tool exposes read-only, non-destructive, open-world annotations and negotiates protocol version `2026-07-28` cleanly to `2025-11-25`.
 
-## More MCP servers and pro tools
+## More MCP Servers and Readiness Check
 
-Browse additional free live-data MCP servers at [mcpstamp.com/free-servers](https://www.mcpstamp.com/free-servers/). Run automated compliance checks on your own endpoints with [McpStamp Check](https://www.mcpstamp.com/check/), or book a security review through [McpStamp Audit Services](https://www.mcpstamp.com/services/#audit). For commercial MCP servers built for production teams, see the [Zovo Pro MCP Bundle](https://mcp.zovo.one/buy/bundle?src=federal-register).
+This server is part of the public MCP directory maintained by MCPStamp and Zovo.
+
+- [Live server page and setup guide](https://www.mcpstamp.com/free-servers/federal-register-regulations-mcp/) with hosted endpoint details and examples for this repo.
+- [Free MCP readiness checker](https://www.mcpstamp.com/check/) to score any MCP server for Claude, ChatGPT, and registry submission.
+- [MCP Readiness Audit ($490)](https://www.mcpstamp.com/services/#audit) for teams shipping a production server who want a hands-on security, schema, and store review.
+- [Zovo Pro MCP Bundle ($39 one-time)](https://mcp.zovo.one/buy/bundle?src=gh.federal-register-regulations-mcp) with hosted commercial servers and priority endpoints.
